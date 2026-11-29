@@ -1,5 +1,5 @@
 #
-# Overrides ZNAPR_ARGS from znapr-backup.service.
+# Overrides ZNAPR_ARGS from znapr.service.
 #
 
 ZNAPR_ARGS="-C -M root -E"

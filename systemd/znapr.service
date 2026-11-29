@@ -7,4 +7,4 @@ Wants=network-online.target
 Type=oneshot
 Environment="ZNAPR_ARGS=-C -M root -E"
 EnvironmentFile=-/etc/default/znapr
-ExecStart=/usr/bin/znapr backup $ZNAPR_ARGS
+ExecStart=/usr/sbin/znapr backup $ZNAPR_ARGS
